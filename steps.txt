@@ -1,0 +1,19 @@
+Install docker destop
+
+Open docker desktop
+
+Open vs code
+
+docker --version
+
+docker run -d -p 6379:6379 --name redis redis
+
+docker exec -it redis redis-cli
+
+(#type)  exit
+
+docker ps
+
+redis_client.py
+
+chat_memory_ttl.py
